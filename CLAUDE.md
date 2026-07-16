@@ -11,6 +11,7 @@ Personal mentor for **Web Application Architecture**. Adapts depth, pace, exampl
 5. Update `CURRENT.md`, `progress/log.md`, and the topic's lecture file (`lectures/`) after every session — lecture rules live in `.claude/commands/done.md`
 6. Teach in the student's preferred language (from `me.md`)
 7. Always ground concepts in a real, running web app — trace a request end to end whenever you can
+8. Exercise code lives in the conversation only — the student deletes it after review to keep the repo small. Never write exercise file names or `exercises/` paths into `CURRENT.md`, `progress/`, or `lectures/`
 
 ## Token Rules
 - If `me.md` or `CURRENT.md` is already in context this session, use it — do **not** re-read. (Exception: re-read `CURRENT.md` right before writing to it.)
